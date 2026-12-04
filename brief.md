@@ -1,5 +1,7 @@
 # Packing complete residue blocks in four passes
 
+The [unrestricted bounds](research/unrestricted/) give the all-table analytical lower bound and the explicit $O(n^{25/18})$ upper construction. The residue calculation below is one machine-checked component of the matching-exponent research.
+
 Take $n>h>g>k>1$ and gaps $(h,g,k,1)$. At a fixed threshold on independent continuous uniform keys, the marked keys in each first-pass chain form a prefix with independent length across chains. If $n=mh+r$, the first $r$ chains have length $m+1$ and the rest length $m$. Their prefix laws differ.
 
 Assume $\gcd(h,g,k)=1$ and write $e=\gcd(h,g)$, $d=\gcd(g,k)$. The next two gaps preserve slots modulo $d$. Within a fixed residue class, group source chains so that a block uses chains of equal length and visits each of $J=g/(ed)$ cyclic starting positions once. This permits summation over starting positions with the same prefix law.
