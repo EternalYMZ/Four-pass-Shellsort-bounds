@@ -1,0 +1,54 @@
+{
+  "final_pass_parameter_pairs": 54,
+  "final_pass_permutation_gap_pairs": 455347,
+  "joint_law_cases": [
+    [
+      0,
+      2,
+      3,
+      2
+    ],
+    [
+      5,
+      2,
+      2,
+      1
+    ],
+    [
+      7,
+      2,
+      3,
+      2
+    ],
+    [
+      8,
+      2,
+      3,
+      2
+    ],
+    [
+      8,
+      3,
+      3,
+      2
+    ],
+    [
+      9,
+      2,
+      4,
+      3
+    ],
+    [
+      9,
+      3,
+      2,
+      1
+    ]
+  ],
+  "joint_law_full_permutations": 811561,
+  "checks": [
+    "Direct shift and key comparison expectations equal both closed formulas",
+    "Record counts have the stated sum-of-independent-Bernoulli distribution",
+    "Joint integer multiplicities equal the convolution at every shift/comparison pair"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "module": "P01Proofs.DivisibleLift",
+  "roots": [
+    "Shellsort.F09.FourPass.sort_on_residue",
+    "Shellsort.F09.FourPass.passCost_split",
+    "Shellsort.F09.FourPass.uniform_residue_cost",
+    "Shellsort.F09.FourPass.uniform_four_pass",
+    "Shellsort.F09.FourPass.divisible_minimizers",
+    "Shellsort.F09.FourPass.divisible_minimum",
+    "Shellsort.F09.FourPass.uniform_divisible"
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "export_sha256": "d127b51ebf36feb8002c4871819e52c1d7561db5b6ddcdf4a568ec2f5c4c7b9c",
+  "export_bytes": 47939203,
+  "nanoda_declarations": 11694,
+  "kernels": [
+    "Lean kernel from an empty environment",
+    "Nanoda"
+  ],
+  "revision": "f03e63288fade4470151e883aae44dfd6a7edf57"
+}
